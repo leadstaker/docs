@@ -15636,6 +15636,10 @@
                         "minLength": 1,
                         "description": "Automations only, in place of `phone` and `channelId`: the agent test chat the run answers in. The messages go into it through its own channel: the test WhatsApp number sends them, and a test of the platform, which has none, only shows them."
                       },
+                      "markRead": {
+                        "type": "boolean",
+                        "description": "Automations only: true reads the lead's earlier messages once the first message goes out, in the Leadstaker and on WhatsApp; false sends without reading any, so an official API channel shows no typing. Absent: as before."
+                      },
                       "contactId": {
                         "type": "string",
                         "minLength": 1
@@ -16107,6 +16111,10 @@
                         "minLength": 1,
                         "description": "Automations only, in place of `phone` and `channelId`: the agent test chat the run answers in. The messages go into it through its own channel: the test WhatsApp number sends them, and a test of the platform, which has none, only shows them."
                       },
+                      "markRead": {
+                        "type": "boolean",
+                        "description": "Automations only: true reads the lead's earlier messages once the first message goes out, in the Leadstaker and on WhatsApp; false sends without reading any, so an official API channel shows no typing. Absent: as before."
+                      },
                       "contactId": {
                         "type": "string",
                         "minLength": 1
@@ -16143,6 +16151,10 @@
                         "type": "string",
                         "minLength": 1,
                         "description": "Automations only, in place of `phone` and `channelId`: the agent test chat the run answers in. The messages go into it through its own channel: the test WhatsApp number sends them, and a test of the platform, which has none, only shows them."
+                      },
+                      "markRead": {
+                        "type": "boolean",
+                        "description": "Automations only: true reads the lead's earlier messages once the first message goes out, in the Leadstaker and on WhatsApp; false sends without reading any, so an official API channel shows no typing. Absent: as before."
                       },
                       "contactId": {
                         "type": "string",
@@ -16206,6 +16218,10 @@
                         "type": "string",
                         "minLength": 1,
                         "description": "Automations only, in place of `phone` and `channelId`: the agent test chat the run answers in. The messages go into it through its own channel: the test WhatsApp number sends them, and a test of the platform, which has none, only shows them."
+                      },
+                      "markRead": {
+                        "type": "boolean",
+                        "description": "Automations only: true reads the lead's earlier messages once the first message goes out, in the Leadstaker and on WhatsApp; false sends without reading any, so an official API channel shows no typing. Absent: as before."
                       },
                       "contactId": {
                         "type": "string",
