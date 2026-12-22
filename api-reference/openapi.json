@@ -17858,6 +17858,13 @@
                       },
                       "description": "On a summary the system wrote of the oldest notes marked for the agent: the ids of the notes it folded."
                     },
+                    "topic": {
+                      "type": "string",
+                      "enum": [
+                        "ORDER"
+                      ],
+                      "description": "On a note the AI agent keeps up to date on a deal, rewritten in place: ORDER, the last order it added up for the customer."
+                    },
                     "editedAt": {
                       "type": "string",
                       "format": "date-time"
@@ -18203,6 +18210,13 @@
                         },
                         "description": "On a summary the system wrote of the oldest notes marked for the agent: the ids of the notes it folded."
                       },
+                      "topic": {
+                        "type": "string",
+                        "enum": [
+                          "ORDER"
+                        ],
+                        "description": "On a note the AI agent keeps up to date on a deal, rewritten in place: ORDER, the last order it added up for the customer."
+                      },
                       "editedAt": {
                         "type": "string",
                         "format": "date-time"
@@ -18523,6 +18537,13 @@
                           "minLength": 1
                         },
                         "description": "On a summary the system wrote of the oldest notes marked for the agent: the ids of the notes it folded."
+                      },
+                      "topic": {
+                        "type": "string",
+                        "enum": [
+                          "ORDER"
+                        ],
+                        "description": "On a note the AI agent keeps up to date on a deal, rewritten in place: ORDER, the last order it added up for the customer."
                       },
                       "editedAt": {
                         "type": "string",
@@ -18855,6 +18876,13 @@
                         },
                         "description": "On a summary the system wrote of the oldest notes marked for the agent: the ids of the notes it folded."
                       },
+                      "topic": {
+                        "type": "string",
+                        "enum": [
+                          "ORDER"
+                        ],
+                        "description": "On a note the AI agent keeps up to date on a deal, rewritten in place: ORDER, the last order it added up for the customer."
+                      },
                       "editedAt": {
                         "type": "string",
                         "format": "date-time"
@@ -19185,6 +19213,13 @@
                           "minLength": 1
                         },
                         "description": "On a summary the system wrote of the oldest notes marked for the agent: the ids of the notes it folded."
+                      },
+                      "topic": {
+                        "type": "string",
+                        "enum": [
+                          "ORDER"
+                        ],
+                        "description": "On a note the AI agent keeps up to date on a deal, rewritten in place: ORDER, the last order it added up for the customer."
                       },
                       "editedAt": {
                         "type": "string",
